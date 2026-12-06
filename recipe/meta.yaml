@@ -9,7 +9,7 @@ source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/discorpy-{{ version }}.tar.gz
   sha256: ff2016f9527bb844e95a64b2ff0b61c9346cdac20490fa63c69fa59c625e2360
 build:  
-  number: 0
+  number: 1
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv
 
@@ -37,7 +37,7 @@ test:
     - python {{ python_min }}
 
 about:
-  home: https://github.com/DiamondLightSource/discorpy
+  home: https://github.com/discorpy/discorpy
   license:  Apache-2.0
   license_file: LICENSE
   summary: 'Camera calibration and correction for radial distortion and perspective distortion'
